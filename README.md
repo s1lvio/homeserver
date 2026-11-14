@@ -168,7 +168,7 @@ Por segurança, garanta que apenas as portas essenciais do servidor fiquem abert
     ```
     sudo ufw enable
     ```
-## Servidor com erro de Certificado no navegor
+## Servidor com erro de Certificado no navegador
 
 alterar o arquivo config.php na pasta 
 /var/snap/nextcloud/current/nextcloud/config
