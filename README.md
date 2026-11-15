@@ -135,7 +135,7 @@ Por padrão, o Nextcloud só permite conexões originadas do endereço `localhos
 - Adicione o IP estático do seu servidor à lista de confiança (substitua o IP pelo endereço correto que você configurou no seu servidor):
     
     ```
-    sudo nextcloud.occ config:system:set trusted_domains 1 --value=192.168.0.152
+    sudo nextcloud.occ config:system:set trusted_domains 1 --value=192.168.0.100
     ```
     
 
